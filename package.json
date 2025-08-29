@@ -1,0 +1,15 @@
+{
+  "name": "array-processor-api",
+  "version": "1.0.0",
+  "description": "A REST API that processes an array and returns various data including even and odd numbers, alphabets, and special characters.",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^4.17.1"
+  },
+  "author": "",
+  "license": "ISC"
+}
